@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
+</head>
+
+<body>
+
+  <!-- pop-up -->
+  <div class="pop-up">
+    <div class="pop-up-msg">follow</div>
+    <button onclick="popButton()" class="pop-btn"></button>
+  </div>
+
+  <!-- Container of Login -->
+
+  <div class="container">
+    <div class="login-name">
+      Login
+    </div>
+    <div class="interact">
+      <input class="uname" type="text" placeholder="Enter the usename">
+      <input class="pass" type="password" placeholder="Enter Password">
+      <p class="forget-pass">Forget Password?</p>
+    </div>
+    <div class="buttonCon">
+      <button onclick="login()">Login</button>
+      <button onclick="signUp()">Sign up</button>
+    </div>
+  </div>
+
+
+  <!-- Container of Signup -->
+
+  <div class="container2">
+    <div class="sign-up-name" onclick="passCheck(), checkDetails()">
+      Sign up
+    </div>
+    <div class="all-input">
+      <div class="name-div">
+        <input class="fname" type="text" placeholder="First Name">
+        <input class="lname" type="text" placeholder="Last Name">
+      </div>
+      <input class="email" type="email" placeholder="Enter email address">
+      <input class="phone" type="text" placeholder="Enter Phone no.">
+      <input class="cpass" type="password" placeholder="Set new Password">
+      <input class="apass" type="password" placeholder="Enter Password again">
+      <button onclick="signUp2()">Sign up</button>
+    </div>
+  </div>  
+</body>
+
+</html>
